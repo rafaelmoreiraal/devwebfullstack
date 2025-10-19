@@ -1,0 +1,100 @@
+.product-list-container {
+  padding: 24px;
+  margin: 20px auto;
+  max-width: 1200px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin-bottom: 24px;
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: 500;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mat-mdc-header-row {
+  background-color: var(--primary-color);
+}
+
+.mat-mdc-header-cell {
+  color: white !important;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.mat-mdc-row {
+  transition: background-color 0.2s ease;
+}
+
+.mat-mdc-row:hover {
+  background-color: rgba(63, 81, 181, 0.04);
+}
+
+.mat-column-actions {
+  width: 120px !important;
+  text-align: right;
+  white-space: nowrap;
+  padding: 8px 16px !important;
+}
+
+button[mat-raised-button] {
+  margin-bottom: 24px;
+  transition: transform 0.2s ease;
+}
+
+button[mat-raised-button]:hover {
+  transform: translateY(-2px);
+}
+
+.action-button {
+  margin: 0 4px;
+  transition: transform 0.2s ease;
+}
+
+.action-button:hover {
+  transform: scale(1.1);
+}
+
+.mat-mdc-cell {
+  padding: 16px 8px;
+}
+
+/* Estilo para a coluna de ações */
+td.mat-column-actions {
+  min-width: 120px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Estilo dos ícones */
+.mat-icon {
+  font-size: 18px;
+  height: 18px;
+  width: 18px;
+  line-height: 18px;
+}
+
+/* Estilo para os botões de ação */
+button[mat-icon-button].action-button {
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+}
+
+/* Efeito de hover nos botões */
+button[mat-icon-button].action-button:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}

@@ -1,0 +1,75 @@
+.form-container {
+  padding: 24px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+mat-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+}
+
+mat-card-header {
+  margin-bottom: 24px;
+}
+
+mat-card-title {
+  color: var(--primary-color);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.mat-mdc-form-field-wrapper {
+  padding-bottom: 8px;
+}
+
+.button-row {
+  margin-top: 32px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+button[mat-raised-button] {
+  min-width: 120px;
+  padding: 8px 24px;
+  transition: all 0.2s ease;
+}
+
+button[mat-raised-button]:hover {
+  transform: translateY(-2px);
+}
+
+.form-section {
+  margin-bottom: 24px;
+}
+
+.form-field-hint {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Animação de entrada do formulário */
+mat-card {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
