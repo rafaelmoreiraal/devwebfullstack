@@ -1,3 +1,5 @@
+Link do video: https://youtu.be/0qzILi1uKd0
+
 Aplicação CRUD Completa: Gerenciamento de Produtos (Node.js/Supabase & Angular)
 Este projeto apresenta uma solução completa para o gerenciamento de produtos através de um sistema CRUD (Criar, Ler, Atualizar, Deletar). A arquitetura é moderna, separando claramente o backend (API) do frontend (Interface do Usuário).
 
